@@ -24,7 +24,7 @@ To embed the published page on another site, add an iframe using the live URL:
 <iframe src="YOUR-PUBLISHED-PAGE-URL" title="Nour AI learning assistant" width="100%" height="680" loading="lazy"></iframe>
 ```
 
-This workspace has no configured Git remote, GitHub CLI, or hosting credentials, so the public deployment cannot be created from this machine yet. After pushing the files to a GitHub repository and enabling Pages, replace the deployment placeholder in `project-report.md` and `presentation.html` with the real Pages URL.
+The project is published from the public repository at https://github.com/Abdelkhalek-5/nour-ai-learning-assistant. The expected Pages URL is https://abdelkhalek-5.github.io/nour-ai-learning-assistant/; confirm that it opens after the workflow succeeds before sharing it with testers.
 
 ## Submission checklist
 

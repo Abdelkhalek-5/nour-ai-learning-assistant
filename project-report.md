@@ -2,7 +2,7 @@
 
 **Team:** [add names]  
 **Course / class:** [add course]  
-**Published chatbot:** [add the working deployment link after publishing]
+**Published chatbot:** https://abdelkhalek-5.github.io/nour-ai-learning-assistant/ (verify availability after deployment completes)
 
 ## Introduction
 
