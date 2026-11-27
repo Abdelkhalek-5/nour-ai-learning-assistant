@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f8fc" />
+  <meta name="description" content="Nour is a friendly learning assistant for AI and chatbot fundamentals." />
+  <title>Nour — AI Learning Companion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#top" aria-label="Nour home"><span class="brand-mark">✳</span><span>Nour<span class="brand-dot">.</span></span></a>
+      <div class="course-card"><div class="course-icon">✦</div><div><span class="eyebrow">YOUR LEARNING SPACE</span><strong>AI & Chatbots</strong><span class="course-caption">Foundations · 6 topics</span></div></div>
+      <div class="side-label">EXPLORE</div>
+      <nav class="topic-nav" aria-label="Learning topics">
+        <button class="topic-link active" data-prompt="Explain artificial intelligence simply"><span>✧</span>AI basics</button>
+        <button class="topic-link" data-prompt="What is machine learning?"><span>◈</span>Machine learning</button>
+        <button class="topic-link" data-prompt="What is NLP?"><span>⌘</span>Natural language</button>
+        <button class="topic-link" data-prompt="How does a chatbot work?"><span>◉</span>Chatbots</button>
+        <button class="topic-link" data-prompt="How do I design a good conversation?"><span>☷</span>Conversation design</button>
+        <button class="topic-link" data-prompt="Give me practice questions"><span>✎</span>Practice quiz</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="mini-avatar">N</div><div><strong>Your study buddy</strong><span>Here whenever you need</span></div><span class="online-dot"></span></div>
+    </aside>
+
+    <section class="main-panel" id="top">
+      <header class="topbar"><div class="mobile-brand"><span class="brand-mark">✳</span> Nour<span class="brand-dot">.</span></div><div class="breadcrumb">My learning <span>/</span> AI & Chatbots</div><div class="top-actions"><span class="privacy"><i></i> Learning mode</span><button class="icon-button" id="new-chat" aria-label="Start a new chat" title="Start a new chat">＋</button></div></header>
+      <div class="content">
+        <div class="welcome-strip"><div><span class="eyebrow">YOUR STUDY SESSION</span><h1>Curiosity looks good on you.</h1><p>Ask a question, explore a concept, or try a quick practice round.</p></div><div class="sparkle-art" aria-hidden="true"><span>✳</span><i></i><b></b></div></div>
+        <div class="chat-card">
+          <div class="chat-head"><div class="assistant-avatar"><img src="nour-avatar.svg" alt="" /><i></i></div><div class="assistant-title"><strong>Nour <span class="verified">✓</span></strong><span>Your AI & Chatbots learning companion</span></div><span class="chat-status"><i></i> Online</span></div>
+          <div class="messages" id="messages" aria-live="polite" aria-label="Chat messages"></div>
+          <div class="suggestion-area" id="suggestions"><span class="suggestion-label">TRY ASKING</span><div class="suggestions"><button data-prompt="Explain artificial intelligence simply">✦ &nbsp;Explain AI simply</button><button data-prompt="How does a chatbot work?">◉ &nbsp;How chatbots work</button><button data-prompt="Give me practice questions">✎ &nbsp;Practice quiz</button></div></div>
+          <form class="composer" id="chat-form"><label class="sr-only" for="user-input">Ask Nour a question</label><input id="user-input" type="text" maxlength="400" autocomplete="off" placeholder="Ask anything about AI & chatbots…" /><button class="send-button" type="submit" aria-label="Send message">↑</button></form>
+          <div class="composer-foot"><span>Made for learning. Check important facts with your course materials.</span><span id="feedback-count">Your feedback helps Nour improve</span></div>
+        </div>
+        <div class="bottom-note"><span>✦</span> Small steps add up. Keep exploring.</div>
+      </div>
+    </section>
+  </main>
+  <script src="knowledge.js"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>
